@@ -6,9 +6,19 @@
 		"dev": "next dev",
 		"build": "next build",
 		"start": "next start",
-		"tsc": "tsc --noEmit"
+		"tsc": "tsc --noEmit",
+		"db:generate": "drizzle-kit generate",
+		"db:migrate": "drizzle-kit migrate",
+		"db:studio": "drizzle-kit studio"
 	},
 	"dependencies": {
+		"@libsql/client": "^0.17.0",
+		"@paralleldrive/cuid2": "^3.3.0",
+		"bcryptjs": "^3.0.3",
+		"dotenv": "^17.2.3",
+		"drizzle-orm": "^0.45.1",
+		"hono": "^4.11.7",
+		"jotai": "^2.17.0",
 		"next": "16.1.6",
 		"react": "19.2.3",
 		"react-dom": "19.2.3"
@@ -19,6 +29,7 @@
 		"@types/node": "^20",
 		"@types/react": "^19",
 		"@types/react-dom": "^19",
+		"drizzle-kit": "^0.31.8",
 		"tailwindcss": "^4",
 		"typescript": "^5"
 	},
